@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "allowed": [{"https://tarjetarojatv.xyz/"}, {"https://pirlotv.la"}],
+  "allowed": ["tarjetarojatv.xyz", "pirlotv.la"],
   "sites": [
     { "title": "Cuevana 3 (Inglés)", "url": "https://cuevana3z.one/inicio" },
     { "title": "Cuevana 8", "url": "https://www.cuevana-8.plus" },
