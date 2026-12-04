@@ -10,7 +10,7 @@
     { "title": "YT Music", "url": "https://music.youtube.com" }
   ],
   "devices": {
-    "1ec776ea01635734": { "name": "S25 Ultra", "expires": "2026-12-05" },
+    "3ec05cefbf5165ea": { "name": "S25 Ultra", "expires": "2026-12-05" },
     "1220033c58d6b4ca": { "name": "TV Xiaomi Samuel", "expires": "2027-01-15" }
   }
 }
