@@ -1,5 +1,14 @@
 {
   "enabled": true,
+  "allowed": [""],
+  "sites": [
+    { "title": "Cuevana 3 (Inglés)", "url": "https://cuevana3z.one/inicio" },
+    { "title": "Cuevana 8", "url": "https://www.cuevana-8.plus" },
+    { "title": "Futbol", "url": "https://pirlotv.la/canales.php" },
+    { "title": "LaCartoons", "url": "https://www.lacartoons.com" },
+    { "title": "Youtube", "url": "https://youtube.com" },
+    { "title": "YT Music", "url": "https://music.youtube.com" }
+  ],
   "devices": {
     "1ec776ea01635734": { "name": "S25 Ultra", "expires": "2026-12-05" },
     "1220033c58d6b4ca": { "name": "TV Xiaomi Samuel", "expires": "2027-01-15" }
