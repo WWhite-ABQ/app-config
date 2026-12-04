@@ -12,6 +12,7 @@
   ],
   "devices": {
     "1ec776ea01635734": { "name": "S25 Ultra", "expires": "2026-12-05" },
+    "9c6cb26088faad45": { "name": "Tato", "expires": "2026-12-08" },
     "22a3aa14b5b19098": { "name": "TV Xiaomi Samuel", "expires": "2027-01-15" }
   }
 }
