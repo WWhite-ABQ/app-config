@@ -1,13 +1,6 @@
-#S25Ultra
+#Test
 {
   "enabled": true,
   "expires": "2026-12-04",
-  "devices": ["3ec05cefbf5165ea"]
-}
-
-#TV Xiaomi
-{
-  "enabled": true,
-  "expires": "2027-06-30",
-  "devices": ["1220033c58d6b4ca"]
+  "devices": ["3ec05cefbf5165ea", "1220033c58d6b4ca"]
 }
