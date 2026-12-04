@@ -2,6 +2,6 @@
   "enabled": true,
   "devices": {
     "3ec05cefbf5165ea": { "name": "S25 Ultra", "expires": "2026-12-03" },
-    "1220033c58d6b4ca": { "name": "TV Xiaomi Samuel", "expires": "2027-01-15" },
+    "1220033c58d6b4ca": { "name": "TV Xiaomi Samuel", "expires": "2027-01-15" }
   }
 }
